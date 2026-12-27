@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COO — Operations · Ninlates</title>
+<meta name="description" content="COO page: status pelanggan, day-since-last-purchase, package dan follow-up list Ninlates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="index.html">Ninlates <span>·</span> Executive Dashboard</a>
+    <nav class="nav" aria-label="Halaman">
+      <a href="index.html">Overview</a>
+      <a href="ceo.html">CEO</a>
+      <a href="cmo.html">CMO</a>
+      <a href="coo.html" class="on" aria-current="page">COO</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="eyebrow">COO · Operations · data sampai 20 Dis 2026</p>
+  <h1>COO — Operations</h1>
+  <p class="lede">Status pelanggan, follow-up, package dan cara pelanggan bayar.</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="label">Active</div><div class="val">126</div><div class="sub">member aktif</div></div>
+    <div class="kpi"><div class="label">Inactive (expired)</div><div class="val">112</div><div class="sub">pernah beli, dah luput</div></div>
+    <div class="kpi"><div class="label">Never subscribed</div><div class="val">110</div><div class="sub">belum pernah beli</div></div>
+    <div class="kpi"><div class="label">&gt;60 hari tak beli</div><div class="val">131</div><div class="sub">dari 252 yang ada rekod</div></div>
+  </div>
+
+  <section>
+    <div class="grid2 even">
+      <div class="card">
+        <h3>Days since last purchase</h3>
+        <p class="note">252 pelanggan dengan rekod · Customer Database</p>
+        <div class="chart sm" role="img" aria-label="0-30 hari 74; 31-60 hari 47; 61-90 hari 74; 90+ hari 57">
+          <div class="col"><div class="v">74</div><div class="b" style="height:100%"></div><div class="m">0–30</div></div>
+          <div class="col"><div class="v">47</div><div class="b" style="height:64%"></div><div class="m">31–60</div></div>
+          <div class="col"><div class="v">74</div><div class="b alt" style="height:100%"></div><div class="m">61–90</div></div>
+          <div class="col"><div class="v">57</div><div class="b alt" style="height:77%"></div><div class="m">90+</div></div>
+        </div>
+        <p class="note" style="margin:8px 0 0">Hijau gelap = 0–30 hari · hijau muda = &gt;60 hari.</p>
+      </div>
+      <div class="card">
+        <h3>New customers ikut bulan join</h3>
+        <p class="note">Customer Database · Join Date</p>
+        <div class="chart sm" role="img" aria-label="New customers: Ogo 106; Sep 109; Okt 88; Nov 44; Dis 1">
+          <div class="col"><div class="v">106</div><div class="b" style="height:97%"></div><div class="m">Ogo</div></div>
+          <div class="col"><div class="v">109</div><div class="b" style="height:100%"></div><div class="m">Sep</div></div>
+          <div class="col"><div class="v">88</div><div class="b" style="height:81%"></div><div class="m">Okt</div></div>
+          <div class="col"><div class="v">44</div><div class="b" style="height:40%"></div><div class="m">Nov</div></div>
+          <div class="col"><div class="v">1</div><div class="b dim" style="height:1%"></div><div class="m">Dis</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid2 even">
+      <div class="card">
+        <h3>Package status</h3>
+        <p class="note">528 transactions · Package Status dari Transactions</p>
+        <div class="bars">
+          <div class="brow"><span class="nm">Expired</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="n">277</span></div>
+          <div class="brow"><span class="nm">Active</span><span class="tr"><span class="fl" style="width:41%"></span></span><span class="n">113</span></div>
+          <div class="brow"><span class="nm">Inactive</span><span class="tr"><span class="fl" style="width:1%"></span></span><span class="n">3</span></div>
+          <div class="brow"><span class="nm">Tiada status</span><span class="tr"><span class="fl" style="width:49%"></span></span><span class="n">135</span></div>
+        </div>
+        <ul class="ins" style="margin-top:14px">
+          <li><span><strong>24 package Active akan expire ≤30 hari</strong> (dari 20 Dis) — peluang renewal.</span></li>
+          <li><span><strong>277 package sudah Expired</strong> — sasaran tawaran semula.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Package paling laku</h3>
+        <p class="note">Ikut bilangan pembelian (Transactions)</p>
+        <div class="bars">
+          <div class="brow"><span class="nm">Malaysia Day Promo</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="n">153</span></div>
+          <div class="brow"><span class="nm">Ninlates RM98</span><span class="tr"><span class="fl" style="width:59%"></span></span><span class="n">90</span></div>
+          <div class="brow"><span class="nm">Deepavali Promo</span><span class="tr"><span class="fl" style="width:54%"></span></span><span class="n">83</span></div>
+          <div class="brow"><span class="nm">RM200 For 5 Classes</span><span class="tr"><span class="fl" style="width:38%"></span></span><span class="n">58</span></div>
+          <div class="brow"><span class="nm">Event promo RM199</span><span class="tr"><span class="fl" style="width:18%"></span></span><span class="n">27</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h3>Payment method</h3>
+      <p class="note">528 transactions · jumlah RM83,695</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>Method</th><th>Transactions</th><th>Revenue</th></tr></thead>
+          <tbody>
+            <tr><td>FPX</td><td>263</td><td>RM51,196</td></tr>
+            <tr><td>CARD</td><td>124</td><td>RM23,226</td></tr>
+            <tr><td>Free</td><td>87</td><td>RM0</td></tr>
+            <tr><td>LINK</td><td>30</td><td>RM5,075</td></tr>
+            <tr><td>GRABPAY</td><td>24</td><td>RM4,198</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h3>Follow-up list: pelanggan &gt;60 hari tak beli</h3>
+      <p class="note">131 pelanggan · nama, hari sejak pembelian terakhir, package terakhir</p>
+      <div class="search">
+        <label class="sr" for="q">Cari pelanggan</label>
+        <input id="q" type="search" placeholder="Cari nama atau package…" autocomplete="off">
+      </div>
+      <div class="tblwrap">
+        <table class="tbl" id="followTable">
+          <thead><tr><th>Customer</th><th>Hari</th><th>Last package</th></tr></thead>
+          <tbody id="followBody"></tbody>
+        </table>
+      </div>
+      <p class="note" id="followCount" style="margin:10px 0 0"></p>
+    </div>
+  </section>
+</main>
+
+<footer>COO page · sumber: Customer Database (348 pelanggan) dan Ninlates Sales Report (Transactions), sampai 20 Dis 2026</footer>
+
+<script>
+(function(){
+  var FOLLOWUP = [["Apeh Lates",112,"Promo Merdeka"],["Anne Kadir",103,"Promo Merdeka"],["Sabrina B",103,"Group"],["Azrin Ahmad",103,"Promo Merdeka"],["Noona M",103,"Promo Merdeka"],["Nik Zaty Syakirah Abdullah Suhaimi",103,"Promo Merdeka"],["Erin A. Hassaim",103,"Promo Merdeka"],["ZULAIKHA ZAHIRAH",103,"Promo Merdeka"],["Hazarithsofia Hashim",103,"Promo Merdeka"],["Amelia Alfira",103,"Promo Merdeka"],["Reem Syed",102,"Promo Merdeka"],["Fatin Kamarudin",102,"Promo Merdeka"],["Azweena Azhar",102,"Promo Merdeka"],["Amalin Nasuha Nazir",102,"Promo Merdeka"],["ILYANA NORSAIDAH Ab rahman",102,"Promo Merdeka"],["Nurul Anis Junaidi",102,"Promo Merdeka"],["Fira Diana Shaffila",101,"Promo Merdeka"],["Mas Dayana",101,"RM200 For 5 Classes"],["Nurul Roslan",101,"Promo Merdeka"],["Maria Kristina",99,"RM200 For 5 Classes"],["Eina Lan",99,"60 Classes Free 5 Classes"],["Ainie Nordiana",99,"RM200 For 5 Classes"],["Nur Asyura Abdul Aziz",99,"RM200 For 5 Classes"],["Wafa Syafiqah",99,"RM200 For 5 Classes"],["Fatihah Ashirah",99,"RM200 For 5 Classes"],["Nurqurratu Ain Mohammad Ikbal",99,"RM200 For 5 Classes"],["Noona M",99,"RM200 For 5 Classes"],["Linda Tay",99,"RM200 For 5 Classes"],["Siti Asiah",99,"RM200 For 5 Classes"],["Siti Nurfilza Shaharom",99,"RM200 For 5 Classes"],["Apple Goh",99,"RM200 For 5 Classes"],["Wong Mee Yee",99,"RM200 For 5 Classes"],["Shobha Thiaga",99,"RM200 For 5 Classes"],["ain razlan",99,"RM200 For 5 Classes"],["Farah Liyana Abdul Aziz",99,"RM200 For 5 Classes"],["Peggy Cheng",99,"RM200 For 5 Classes"],["Safinah Hisham",99,"RM200 For 5 Classes"],["Nur Aina Syakira Syafiq Sim",99,"RM200 For 5 Classes"],["Mohd Ghazali Udin",99,"RM200 For 5 Classes"],["Nur Adriana Wong",99,"RM200 For 5 Classes"],["Mus’ab Md Aris",99,"RM200 For 5 Classes"],["Syaza Diyana",99,"RM200 For 5 Classes"],["Kyna Saidin",99,"RM200 For 5 Classes"],["Aslia AS",98,"RM200 For 5 Classes"],["Rania Furqan",98,"Promo Merdeka"],["Evelynn Chia",97,"RM200 For 5 Classes"],["Ezzah Khan",97,"RM200 For 5 Classes"],["Aishah Abdullah",97,"Promo Merdeka"],["Sharifah Nasibah",95,"RM200 For 5 Classes"],["Alya Diyana binti Nadzri",95,"10 Classes Free 2 Classes"],["Sya Ain",94,"Promo Merdeka"],["Fyka Afendi",94,"Promo Merdeka"],["Subhatharshni MOHAN",93,"Ninlates RM98"],["Bella Asril",93,"Ninlates RM98"],["Syahirah Alisha Binti Mohd Shafie",92,"10 Classes Free 2 Classes"],["Fadhilah Zulkifli",91,"Ninlates RM98"],["Amirah Qurratuain Hairul Amri",91,"Ninlates RM98"],["ila karim",89,"Ninlates RM98"],["Nurul Afiqah",88,"Ninlates RM98"],["Farah Wahidah Othman",88,"Ninlates RM98"],["Nysa Mustafa",87,"Ninlates RM98"],["Sasha Kamilia",86,"Ninlates RM98"],["ZETI ZARITA WAN AHMAD NATHRI",86,"Ninlates RM98"],["amalina nizam",84,"Ninlates RM98"],["Nur Adlina",81,"Deepavali Promo"],["Az Fit",81,"Malaysia Day Promo"],["Aida Zemani",81,"Deepavali Promo"],["Nik syazana Amira adni",80,"Deepavali Promo"],["Nik Shazwani Elyana Binti Adni",80,"Deepavali Promo"],["Mazura Kamaludin",80,"Deepavali Promo"],["Atikah AbdRazak",80,"Deepavali Promo"],["Rara",80,"Bring Your Bestie"],["Sofia Mohd Uzir",80,"Deepavali Promo"],["Anis Amanina R",80,"Deepavali Promo"],["Nurain .",80,"Deepavali Promo"],["Annisa Putri",79,"Deepavali Promo"],["Nur Ashiqin",79,"Malaysia Day Promo"],["NOR Ain",79,"Bring Your Bestie"],["Nur Aqilah",79,"Ninlates RM98"],["Intan Zul",78,"Bring Your Bestie"],["Afy Sufiana",77,"Deepavali Promo"],["Noor Ashikin Mohd Rom",77,"Deepavali Promo"],["Hidayah Rezuan",76,"Deepavali Promo"],["Mona fiara Mat isa",74,"Ninlates RM98"],["L Z",72,"Deepavali Promo"],["INTAN NURLADYANA",72,"Deepavali Promo"],["Jen Ooi",72,"Deepavali Promo"],["Fatin Amalina",72,"Group"],["nurul hidayah kamal",72,"Group"],["Nur Zakirah Zahari",71,"Deepavali Promo"],["Nur Athirah",71,"Bring Your Bestie"],["Nurul Huda Mohd Nor",69,"Deepavali Promo"],["NorHasniza Ahmad",69,"Ninlates RM98"],["Nora Ab Raman",68,"Deepavali Promo"],["Dina Baharuddin",68,"Deepavali Promo"],["eyka nazim",68,"Ninlates RM98"],["Pei Wen",68,"Ninlates RM98"],["Siti Zubaidah",68,"Ninlates RM98"],["Farihin Aminudin",67,"Deepavali Promo"],["Siti Hajar Mohamad",67,"Deepavali Promo"],["Shima Noordin",67,"Deepavali Promo"],["Norul Akmar",66,"Deepavali Promo"],["Fasha Razali",66,"Deepavali Promo"],["Liyana Suhaimi",66,"Deepavali Promo"],["Nurul Izyan Mohd Nazri",66,"Deepavali Promo"],["Falisha Crossley",65,"Deepavali Promo"],["Tharshini Janardhanan",65,"Deepavali Promo"],["Athirah Rosli",65,"Deepavali Promo"],["Sofina Sani",65,"Deepavali Promo"],["Maisarah Hussein",65,"Deepavali Promo"],["nurul nabila binti ismail",65,"Ninlates RM98"],["cassandra lim",64,"Deepavali Promo"],["Ezani M",64,"Bring Your Bestie"],["Nadia Karmilla Kadir",64,"Deepavali Promo"],["Farah Ali",63,"Deepavali Promo"],["Hanin Syaida Mohd Roslan",63,"Deepavali Promo"],["faziah shahdan",63,"Deepavali Promo"],["Aina Khir",63,"Deepavali Promo"],["Diana Daud",63,"Deepavali Promo"],["Fatihah Azman",63,"Ninlates RM98"],["Amalina Roslan",63,"Group"],["Sharifah nur nadiah Syed yassin",63,"Ninlates RM98"],["Aiza Yusoff",63,"Ninlates RM98"],["Puteri Omar",62,"Deepavali Promo"],["Siti Hazirawati",62,"Ninlates RM98"],["Siti Khadijah Sabturani",61,"Deepavali Promo"],["Noor Izyani",61,"Deepavali Promo"],["Khirani Putri",61,"Ninlates RM98"],["Shana Alimamod",61,"Ninlates RM98"],["Ihsan Moussa",61,"Ninlates RM98"],["Shaz Sabri",61,"Ninlates RM98"]];
+  var body = document.getElementById("followBody");
+  var q = document.getElementById("q");
+  var count = document.getElementById("followCount");
+
+  function render(filter){
+    var f = (filter || "").toLowerCase().trim();
+    var rows = FOLLOWUP.filter(function(r){
+      return !f || r[0].toLowerCase().indexOf(f) > -1 || r[2].toLowerCase().indexOf(f) > -1;
+    });
+    body.innerHTML = rows.map(function(r){
+      return '<tr><td>' + esc(r[0]) + '</td><td>' + r[1] + '</td><td>' + esc(r[2] || "–") + '</td></tr>';
+    }).join("") || '<tr><td colspan="3">Tiada padanan.</td></tr>';
+    count.textContent = "Menunjukkan " + rows.length + " daripada " + FOLLOWUP.length + " pelanggan.";
+  }
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  q.addEventListener("input", function(){ render(q.value); });
+  render("");
+})();
+</script>
+</body>
+</html>
